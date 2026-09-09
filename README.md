@@ -20,7 +20,7 @@ AssilOS 1.2 is written in Assembly, you need:
 - QEMU (recommanded), DOSBox-X, VirtualBox, VMware, bochs
 - CSM enable
 
-## Avilable commands
+## Available commands
 - stra
 - about
 - chset
