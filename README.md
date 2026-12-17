@@ -1,6 +1,8 @@
 # AssilOS 1.2
 AssilOS 1.2 is 16-bit OS that based on AtieDOS.
 
+[![Stand With Palestine](https://raw.githubusercontent.com/TheBSD/StandWithPalestine/main/banner-no-action.svg)](https://thebsd.github.io/StandWithPalestine)
+
 ## License
 AssilOS 1.2 is released under BSD 3-Clause, you can modify, study, or sell under BSD terms.
 
